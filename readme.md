@@ -10,7 +10,7 @@ tr43tt
 
 ### URLs
 
-`/reset` will reset the data in the database with a load of:f
+`/reset` will reset the data in the database with a load of:fsefsedf
 
 - users
 - jokes
